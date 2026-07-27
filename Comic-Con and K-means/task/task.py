@@ -4,9 +4,9 @@ import numpy as np
 
 def read_image(path='superman-batman.png'):
     # Here, load the image using PIL's open function.
-    image = # TODO
+    image = Image.open(path)
     # Reshape the image into an (M x N, 3) array.
-    return # TODO
+    return np.array(image).reshape(-1, 3)
 
 
 if __name__ == '__main__':

@@ -4,25 +4,27 @@ files:
     visible: true
     placeholders:
       - offset: 153
-        length: 6
+        length: 16
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 153
         initialized_from_dependency: false
         encrypted_possible_answer: /RpB9iIHeYzvA18LlRGijtN4Yrwif1lEfsJOzuMO99Y=
-        selected: false
-        status: Unchecked
-      - offset: 221
-        length: 6
+        selected: true
+        status: Solved
+        student_answer: Image.open(path)
+      - offset: 224
+        length: 37
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 221
         initialized_from_dependency: false
         encrypted_possible_answer: H3LXFU1nClO3x8Pn/RGwKPi/PAldFmP4WnJcdrd9Kh4=
-        selected: false
-        status: Unchecked
+        selected: true
+        status: Solved
+        student_answer: "return np.array(image).reshape(-1, 3)"
     learner_created: false
   - name: tests/test_task.py
     visible: false
@@ -65,5 +67,8 @@ files:
     is_binary: true
     learner_created: false
 feedback_link: https://docs.google.com/forms/d/e/1FAIpQLScqAfU990a9LiNolBdSrMVInejEmaMmyagLTJmhwUwjUysffg/viewform?usp=pp_url&entry.2103429047=Comic-Con+and+k-means+/+Reading+an+Image
-status: Unchecked
-record: -1
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 27 Jul 2026 13:22:54 UTC"
+record: 5
