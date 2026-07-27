@@ -4,7 +4,7 @@ files:
     visible: true
     placeholders:
       - offset: 137
-        length: 6
+        length: 32
         placeholder_text: "# TODO"
         initial_state:
           length: 6
@@ -12,27 +12,30 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: xUKAJG1Tk9vNX80U6zG134Jr5HnGPS8WQjHFWHBFP383m7P786L53Es0okhuDCqI
         selected: false
-        status: Unchecked
-      - offset: 267
-        length: 6
+        status: Solved
+        student_answer: "np.unique(y, return_counts=True)"
+      - offset: 293
+        length: 48
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 267
         initialized_from_dependency: false
         encrypted_possible_answer: qpXZwIkAMCADm9uRCtxVoA==
-        selected: false
-        status: Unchecked
-      - offset: 411
-        length: 6
+        selected: true
+        status: Solved
+        student_answer: "[counts[i] / len(y) for i in range(len(counts))]"
+      - offset: 543
+        length: 1
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 411
         initialized_from_dependency: false
         encrypted_possible_answer: gTxdF0WXwYfAniXnn9NyLlwhUGgBGhzGdACwX31u2tY=
-        selected: false
-        status: Unchecked
+        selected: true
+        status: Solved
+        student_answer: H
     learner_created: false
   - name: node.py
     visible: true
@@ -70,5 +73,8 @@ files:
   - name: task.py
     visible: true
     learner_created: false
-status: Unchecked
-record: -1
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 27 Jul 2026 14:42:52 UTC"
+record: 10

@@ -4,35 +4,38 @@ files:
     visible: true
     placeholders:
       - offset: 250
-        length: 6
+        length: 37
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 250
         initialized_from_dependency: false
         encrypted_possible_answer: qTzlFe+89QRgJhoTTez7IZQw1pcNvKXYNAm+4ml8N2fBWsm9Sol6WwGZx0VjBACz
-        selected: false
-        status: Unchecked
-      - offset: 1196
-        length: 6
+        selected: true
+        status: Solved
+        student_answer: "np.unique(labels, return_counts=True)"
+      - offset: 1227
+        length: 36
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 1196
         initialized_from_dependency: false
         encrypted_possible_answer: 9uoZ8ziZBH6yR/p29bo8E7E7NP9lv/0tekASuE0bUxUwqs0Cd+pv5G29XPEVtVT8
-        selected: false
-        status: Unchecked
-      - offset: 1522
-        length: 6
+        selected: true
+        status: Solved
+        student_answer: start_x + (percent * 500) / sum_hist
+      - offset: 1583
+        length: 5
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 1522
         initialized_from_dependency: false
         encrypted_possible_answer: +X9rG+TkdlEB6sm7ycAaMA==
-        selected: false
-        status: Unchecked
+        selected: true
+        status: Solved
+        student_answer: end_x
     learner_created: false
   - name: clustering.py
     visible: true
@@ -64,5 +67,8 @@ files:
   - name: processing.py
     visible: false
     learner_created: false
-status: Unchecked
-record: -1
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 27 Jul 2026 14:30:44 UTC"
+record: 7

@@ -4,7 +4,7 @@ files:
     visible: true
     placeholders:
       - offset: 1408
-        length: 24
+        length: 21
         placeholder_text: "# TODO"
         initial_state:
           length: 6
@@ -12,9 +12,10 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: 8MlSljniqM4qvStOWO0gmJ6qVTDmKOmavo4g+tsoYi0=
         selected: true
-        status: Failed
-      - offset: 1625
-        length: 19
+        status: Solved
+        student_answer: "distance_metric(X, c)"
+      - offset: 1622
+        length: 27
         placeholder_text: "# TODO"
         initial_state:
           length: 6
@@ -22,9 +23,10 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: frx/H5Pm5blt8DS4wUaVAOUJf2NnxsezhnfhBxmpzWs=
         selected: true
-        status: Failed
-      - offset: 1770
-        length: 37
+        status: Solved
+        student_answer: "np.argmin(distance, axis=0)"
+      - offset: 1775
+        length: 51
         placeholder_text: "# TODO"
         initial_state:
           length: 6
@@ -32,9 +34,10 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: 0s+L2eF/0I/RGlMLlN7KNg6M75LflUc7zkiOdl56QPIVEqyzKNYckBRB/ntRkzb2+xPQM5nHqDG8LvX93bDVZw==
         selected: true
-        status: Failed
-      - offset: 2641
-        length: 14
+        status: Solved
+        student_answer: "np.array_equal(new_classification, classification):"
+      - offset: 2660
+        length: 25
         placeholder_text: "# TODO"
         initial_state:
           length: 6
@@ -42,7 +45,9 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: NE0v601n7i+uWdB00Hpxgh/6GsSMWMrDe8Tt1L0j1nvGREUAOLTaeze/MCSdsTKp
         selected: true
-        status: Failed
+        status: Solved
+        student_answer: |
+          np.mean(X[mask], axis=0)
     learner_created: false
   - name: distances.py
     visible: true
@@ -78,8 +83,8 @@ files:
     is_binary: true
     learner_created: false
 feedback_link: https://docs.google.com/forms/d/e/1FAIpQLScqAfU990a9LiNolBdSrMVInejEmaMmyagLTJmhwUwjUysffg/viewform?usp=pp_url&entry.2103429047=Comic-Con+and+k-means+/+K-means
-status: Failed
+status: Solved
 feedback:
-  message: Error
-  time: "Mon, 27 Jul 2026 13:37:26 UTC"
-record: -1
+  message: Congratulations!
+  time: "Mon, 27 Jul 2026 14:24:11 UTC"
+record: 6

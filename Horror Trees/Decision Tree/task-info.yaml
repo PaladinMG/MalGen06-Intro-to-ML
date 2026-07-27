@@ -4,17 +4,17 @@ files:
     visible: true
     placeholders:
       - offset: 994
-        length: 6
+        length: 29
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 994
         initialized_from_dependency: false
         encrypted_possible_answer: pX+8+rsM8wRcGsTiDW4SQPfQkmNgfUgG9UzUeWwoRkiw/WbAplyRIMzGqfnk01Ab
-        selected: false
+        selected: true
         status: Unchecked
-      - offset: 1164
-        length: 6
+      - offset: 1187
+        length: 15
         placeholder_text: "# TODO"
         initial_state:
           length: 6
@@ -23,37 +23,37 @@ files:
         encrypted_possible_answer: ynb/d3tYMJk9u2yKlcRcTogrA9YCnase7+e+mgWSfpg=
         selected: false
         status: Unchecked
-      - offset: 1239
-        length: 6
+      - offset: 1271
+        length: 26
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 1239
         initialized_from_dependency: false
         encrypted_possible_answer: 0rya9QBAk9ECqgB5w/PCgBvA700F4GTaNDXe90qLWT0=
-        selected: false
+        selected: true
         status: Unchecked
-      - offset: 1273
-        length: 6
+      - offset: 1325
+        length: 26
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 1273
         initialized_from_dependency: false
         encrypted_possible_answer: 0rya9QBAk9ECqgB5w/PCgL9U4nLkBNF9wxCdN7CQl/0=
-        selected: false
+        selected: true
         status: Unchecked
-      - offset: 1650
-        length: 6
+      - offset: 1722
+        length: 35
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 1650
         initialized_from_dependency: false
         encrypted_possible_answer: 5E4mXcVFlZnlsJDuP4gegqHHdJ6AQX/rEIQO/dVUucr/EqWyawRsm9iGJqsJj/3j
-        selected: false
+        selected: true
         status: Unchecked
-      - offset: 2236
+      - offset: 2337
         length: 6
         placeholder_text: "# TODO"
         initial_state:
@@ -61,9 +61,9 @@ files:
           offset: 2236
         initialized_from_dependency: false
         encrypted_possible_answer: A643njcVznnkIVD5ugk+M/u4h0b64vuEuoeD1u8IPE4=
-        selected: false
+        selected: true
         status: Unchecked
-      - offset: 2266
+      - offset: 2367
         length: 6
         placeholder_text: "# TODO"
         initial_state:
@@ -73,7 +73,7 @@ files:
         encrypted_possible_answer: 8DOmu43UNlzsHatr/6leTuTwPGtUlJgYnmpsxQ8BZIwHB4Mocp2D1CzWD5VS0JYW
         selected: false
         status: Unchecked
-      - offset: 2387
+      - offset: 2488
         length: 6
         placeholder_text: "# TODO"
         initial_state:
@@ -83,7 +83,7 @@ files:
         encrypted_possible_answer: o/VJS1vhXsp0a2BPIE5DJQ==
         selected: false
         status: Unchecked
-      - offset: 2426
+      - offset: 2527
         length: 6
         placeholder_text: "# TODO"
         initial_state:

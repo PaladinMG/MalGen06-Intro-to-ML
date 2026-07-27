@@ -28,15 +28,15 @@ def k_means(X, n_clusters, distance_metric):
         # We iterate through each cluster and calculate its distance to
         # every sample in the dataset.
         for i, c in enumerate(clusters):
-            distance[i] = euclidean_distance(c, i)
+            distance[i] = distance_metric(X, c)
         # Samples are assigned to the class of their nearest
         # cluster.
         # The new_classification array stores these
         # updated assignments.
-        new_classification = np.argmin(distance)
+        new_classification = np.argmin(distance, axis=0)
         # The first stop condition is met when the new_classification
         # is identical to the previous one.
-        if new_classification == classification:
+        if np.array_equal(new_classification, classification):
             break
         classification = new_classification
         # The following loop adjusts cluster centers
@@ -54,7 +54,7 @@ def k_means(X, n_clusters, distance_metric):
             # to the most distant sample in the dataset.
             is_empty_cluster = total_classified == 0
             if not is_empty_cluster:
-                clusters[i] = np.mean(mask)
+                clusters[i] = np.mean(X[mask], axis=0)
             else:
                 clusters[i] = X[np.argmax(distance[i])]
     return classification, clusters

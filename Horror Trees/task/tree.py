@@ -2,6 +2,7 @@ import numpy as np
 from divide import Predicate
 from node import Node
 
+
 # Here, we define the DecisionTree class to store the tree data. It includes
 # the build method, which assigns the resulting subtree to the root attribute.
 # The get_best_predicate static method evaluates all possible predicates for a given trait, returning
@@ -17,23 +18,22 @@ class DecisionTree:
 
     def build_subtree(self, X, y):
         # Get the most informative predicate using the get_best_predicate method
-        predicate = # TODO
+        predicate = self.get_best_predicate(X, y)
 
         # if such predicate is found:
         if predicate:
             # Split the sample using the Predicate class's divide method
-            X1, y1, X2, y2 = # TODO
+            X1, y1, X2, y2 = Predicate(X, y)
             # Build subtrees recursively:
-            true_branch = # TODO
-            false_branch = # TODO
+            true_branch = self.build_subtree(X1, y1)
+            false_branch = self.build_subtree(X2, y2)
             # Return the tree as an instance of Node
             return Node(column=predicate.column, value=predicate.value,
                         true_branch=true_branch, false_branch=false_branch)
         # If no suitable predicate is found, return the most common class label
         else:
             unique_y = np.unique(y, return_counts=True)
-            return # TODO
-        pass
+            return unique_y[0][np.argmax(unique_y[1])]
 
     def get_best_predicate(X, y):
         best_predicate = None
@@ -50,7 +50,7 @@ class DecisionTree:
                 predicate = # TODO
                 gain = # TODO
                 if gain > best_gain:
-                    # assign new values
+                    # Assign new values
                     best_predicate = # TODO
                     best_gain = # TODO
 
@@ -86,6 +86,7 @@ class DecisionTree:
             # Repeat this process recursively for the new branch
             # return # TODO
 
-    # Below, we define a __repr__ method to provide a human-readable representation of Decision Tree instances
+    # Below, we define a __repr__ method to provide a human-readable
+    # representation of Decision Tree instances
     def __repr__(self):
         return f'Decision Tree: \n{self.root};\n'

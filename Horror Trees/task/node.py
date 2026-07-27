@@ -6,7 +6,10 @@ class Node:
     def __init__(self, column=-1, value=None, true_branch=None, false_branch=None):
         # Implement the four attributes of the Node class:
         # column, value, true_branch, false_branch
-        # TODO
+        self.column = column
+        self.value = value
+        self.true_branch = true_branch
+        self.false_branch = false_branch
         pass
 
     # Below, we define a __repr__ method to provide a human-readable representation of Node instances.

@@ -4,15 +4,20 @@ files:
     visible: true
     placeholders:
       - offset: 443
-        length: 6
+        length: 127
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 443
         initialized_from_dependency: false
         encrypted_possible_answer: A3SqrB3K16qnJ50Bqz1cY5CxQy4TFwLsQvgiQQ9Pqndc4ZGAbUzCzFeI2f3tHRDYrThZNiI0SzYx/bCU7+t6WEoJtGGLluSZjHQXX6raJ5unRvxzCQVsqnanGUi7TlrzsB8wfkIM45fpofWyOD1522jN0wPavw9/nk2diaMfC04=
-        selected: false
-        status: Unchecked
+        selected: true
+        status: Solved
+        student_answer: |-
+          self.column = column
+                  self.value = value
+                  self.true_branch = true_branch
+                  self.false_branch = false_branch
     learner_created: false
   - name: task.py
     visible: true
@@ -54,5 +59,8 @@ files:
     is_binary: true
     learner_created: false
 feedback_link: https://docs.google.com/forms/d/e/1FAIpQLScqAfU990a9LiNolBdSrMVInejEmaMmyagLTJmhwUwjUysffg/viewform?usp=pp_url&entry.2103429047=Horror+Trees+/+Node
-status: Unchecked
-record: -1
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 27 Jul 2026 14:39:46 UTC"
+record: 9
