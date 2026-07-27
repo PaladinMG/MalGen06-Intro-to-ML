@@ -1,0 +1,67 @@
+type: edu
+files:
+  - name: crossvalidation.py
+    visible: true
+    placeholders:
+      - offset: 351
+        length: 29
+        placeholder_text: "# TODO"
+        initial_state:
+          length: 6
+          offset: 351
+        initialized_from_dependency: false
+        encrypted_possible_answer: tPTyPzZYTmOUiQKw4g589FTwROKJQ8mhvLTTQsqJoPNakmgaO0ujPgvNaBs/dtc0
+        selected: true
+        status: Solved
+        student_answer: "np.delete(X_train, i, axis=0)"
+      - offset: 518
+        length: 29
+        placeholder_text: "# TODO"
+        initial_state:
+          length: 6
+          offset: 495
+        initialized_from_dependency: false
+        encrypted_possible_answer: 0DreZE9xzio5DTk6rq3k/F2kn5x3VODJ9SVCh8fQDtWoIbrKmEVdDzVc0Wdiqj07
+        selected: true
+        status: Solved
+        student_answer: "np.delete(y_train, i, axis=0)"
+      - offset: 772
+        length: 84
+        placeholder_text: "# TODO"
+        initial_state:
+          length: 6
+          offset: 726
+        initialized_from_dependency: false
+        encrypted_possible_answer: i1f2ltxwEvFdlI6fQ+bxV8qeaWEMmpV+3fnvcwHBEZ6DEe68dmxM7UwBn8eIAI/MrJ+twoGxQoXk7tHJn//3ld2eMileX3upJT2QJmL8iJU=
+        selected: true
+        status: Solved
+        student_answer: "knn(x_train_cur, y_train_cur, X_test=[X_train[i]], k=k, dist=dist)[0]\
+      \ != y_train[i]:"
+    learner_created: false
+  - name: task.py
+    visible: true
+    learner_created: false
+  - name: wine.csv
+    visible: true
+    learner_created: false
+  - name: __init__.py
+    visible: false
+    learner_created: false
+  - name: tests/test_task.py
+    visible: false
+    learner_created: false
+  - name: distances.py
+    visible: true
+    learner_created: false
+  - name: metrics.py
+    visible: true
+    learner_created: false
+  - name: metric_classification.py
+    visible: true
+    learner_created: false
+feedback_link: https://docs.google.com/forms/d/e/1FAIpQLScqAfU990a9LiNolBdSrMVInejEmaMmyagLTJmhwUwjUysffg/viewform?usp=pp_url&entry.2103429047=Neighbors+and+Wine+/+Leave-one-out
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 27 Jul 2026 01:49:16 UTC"
+record: 4

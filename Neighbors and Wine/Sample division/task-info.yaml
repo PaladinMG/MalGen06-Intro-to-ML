@@ -1,0 +1,84 @@
+type: edu
+files:
+  - name: task.py
+    visible: true
+    placeholders:
+      - offset: 249
+        length: 22
+        placeholder_text: "# TODO"
+        initial_state:
+          length: 6
+          offset: 249
+        initialized_from_dependency: false
+        encrypted_possible_answer: e3X8UbqsdX+Odj38g/Sg6kUF9I/Ounq4ruC2V6IHTzk=
+        selected: true
+        status: Solved
+        student_answer: "X[indices[:train_len]]"
+      - offset: 365
+        length: 22
+        placeholder_text: "# TODO"
+        initial_state:
+          length: 6
+          offset: 349
+        initialized_from_dependency: false
+        encrypted_possible_answer: X5htBDq37IqnfHghrO1Y2/+z2sNATC70lF6eVGsFb0A=
+        selected: true
+        status: Solved
+        student_answer: "X[indices[train_len:]]"
+      - offset: 489
+        length: 22
+        placeholder_text: "# TODO"
+        initial_state:
+          length: 6
+          offset: 457
+        initialized_from_dependency: false
+        encrypted_possible_answer: 78icxl0eWP3MDyT//X5ABB5pYy4MTuWZNDSr2SOkfEE=
+        selected: true
+        status: Solved
+        student_answer: "y[indices[:train_len]]"
+      - offset: 605
+        length: 22
+        placeholder_text: "# TODO"
+        initial_state:
+          length: 6
+          offset: 557
+        initialized_from_dependency: false
+        encrypted_possible_answer: FTgPLJIUGpM5lZ3+NAglQg79KlnSOJLnWbPunRR3rg0=
+        selected: true
+        status: Solved
+        student_answer: "y[indices[train_len:]]"
+    learner_created: false
+  - name: wine.csv
+    visible: true
+    learner_created: false
+  - name: __init__.py
+    visible: false
+    learner_created: false
+  - name: tests/__init__.py
+    visible: false
+    learner_created: false
+  - name: tests/test_task.py
+    visible: false
+    learner_created: false
+  - name: wine.jpg
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: distances.py
+    visible: false
+    learner_created: false
+  - name: metrics.py
+    visible: false
+    learner_created: false
+  - name: crossvalidation.py
+    visible: false
+    learner_created: false
+  - name: metric_classification.py
+    visible: false
+    learner_created: false
+feedback_link: https://docs.google.com/forms/d/e/1FAIpQLScqAfU990a9LiNolBdSrMVInejEmaMmyagLTJmhwUwjUysffg/viewform?usp=pp_url&entry.2103429047=Neighbors+and+Wine+/+Sample+Division
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 26 Jul 2026 23:49:04 UTC"
+record: 1
