@@ -4,7 +4,7 @@ files:
     visible: true
     placeholders:
       - offset: 256
-        length: 6
+        length: 35
         placeholder_text: "# TODO"
         initial_state:
           length: 6
@@ -12,37 +12,41 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: RbZLxLkXnXZCEYfg6jmzBbJ2wXyJT5+n6erS2d/iXlUZjU4mKu5x+QSk3zowIQW5
         selected: false
-        status: Unchecked
-      - offset: 503
-        length: 6
+        status: Solved
+        student_answer: "np.genfromtxt(fname, delimiter=',')"
+      - offset: 532
+        length: 36
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 503
         initialized_from_dependency: false
         encrypted_possible_answer: K423FkLRFDqN1a1n+Gzm2lPvFimc0wUdrmHvzmB78XnXL+8oxKzuwPH+qD51mEFq
-        selected: false
-        status: Unchecked
-      - offset: 644
-        length: 6
+        selected: true
+        status: Solved
+        student_answer: (X - X.mean(axis=0)) / X.std(axis=0)
+      - offset: 702
+        length: 28
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 644
         initialized_from_dependency: false
         encrypted_possible_answer: 0DreZE9xzio5DTk6rq3k/PU38C4XaNzw11wE9OiRA7BfAW7Ak9tupq8Mn2U5F5D8QyYgMI4VfVuonKO9/Y/kIA==
-        selected: false
-        status: Unchecked
-      - offset: 699
-        length: 6
+        selected: true
+        status: Solved
+        student_answer: " np.insert(X, 0, -1, axis=1)"
+      - offset: 779
+        length: 9
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 699
         initialized_from_dependency: false
         encrypted_possible_answer: tTzsQfdU5xE82Wc0/uCXGg==
-        selected: false
-        status: Unchecked
+        selected: true
+        status: Solved
+        student_answer: 1 - 2 * y
     learner_created: false
   - name: tests/test_task.py
     visible: false
@@ -84,5 +88,8 @@ files:
     is_binary: true
     learner_created: false
 feedback_link: https://docs.google.com/forms/d/e/1FAIpQLScQIQGOPF_e3hQMM-nK5CEvJYufaCWpIbESFFSAOmkI55M_7Q/viewform?usp=pp_url&entry.2103429047=Pima+Indians+and+Linear+Classifier+/+Read+Data
-status: Unchecked
-record: -1
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 27 Jul 2026 16:08:36 UTC"
+record: 15

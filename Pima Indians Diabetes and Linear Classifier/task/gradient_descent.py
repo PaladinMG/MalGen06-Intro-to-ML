@@ -26,15 +26,15 @@ class GradientDescent:
 
         # The algorithm stops once the threshold is reached.
         while True:
-            M = # Set M to a dot product of X and weights multiplied by y
-            loss, derivative = # calculate them using loss function of the instance
+            M = np.dot(X, self.weights) * y
+            loss, derivative =  self.loss(M)
 
             # The gradient is the sum along axis 0 of the following array:
             # the product of transposed X and y (X.T * y)
             # multiplied by the transposed derivative (derivative.T)
             # with the final result transposed again (.T).
-            grad_q = # write the expression
-            new_weights = # update the weights
+            grad_q =  ((X.T * y) * derivative.T).T.sum(axis=0)
+            new_weights = self.weights - self.alpha * grad_q
 
             # Record the total loss.
             errors.append(np.sum(loss))
@@ -42,11 +42,11 @@ class GradientDescent:
             if np.linalg.norm(self.weights - new_weights) < self.threshold:
                 break
             # Update the stored weights before the next iteration.
-            self.weights = # set it to the new ones
+            self.weights =  new_weights
         # The method returns the loss history recorded during the fitting process.
         return errors
 
     def predict(self, X):
         # Since there are only two classes, we can return the np.sign of the
         # dot product between X and the weights.
-        return # return the predicted classes
+        return np.sign(np.dot(X, self.weights))

@@ -7,19 +7,19 @@ import numpy as np
 # and diabetes presence.
 def read_data(fname):
     # Load data from a CSV file using numpy.genfromtxt.
-    data = # TODO
+    data = np.genfromtxt(fname, delimiter=',')
     # The data is split into X (all columns but the last) and
     # y (the last column).
     X, y = data[:, :-1], data[:, -1]
     # Standardize features: subtract the mean
     # and divide by the standard deviation for each column.
-    X = # TODO
+    X = (X - X.mean(axis=0)) / X.std(axis=0)
     # Prepend a column of -1s to X.
     # It acts as a pseudo-feature that simplifies our vector
     # calculations later on.
-    X = # TODO
+    X = np.insert(X, 0, -1, axis=1)
     # Map labels from {0,1} to {1,-1}.
-    y =  # TODO
+    y =  1 - 2 * y
     return X, y
 
 

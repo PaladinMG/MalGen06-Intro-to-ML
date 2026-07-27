@@ -18,12 +18,12 @@ class DecisionTree:
 
     def build_subtree(self, X, y):
         # Get the most informative predicate using the get_best_predicate method
-        predicate = self.get_best_predicate(X, y)
+        predicate = self.get_best_predicate(X=X, y=y)
 
         # if such predicate is found:
         if predicate:
             # Split the sample using the Predicate class's divide method
-            X1, y1, X2, y2 = Predicate(X, y)
+            X1, y1, X2, y2 = predicate.divide(X, y)
             # Build subtrees recursively:
             true_branch = self.build_subtree(X1, y1)
             false_branch = self.build_subtree(X2, y2)
@@ -35,7 +35,7 @@ class DecisionTree:
             unique_y = np.unique(y, return_counts=True)
             return unique_y[0][np.argmax(unique_y[1])]
 
-    def get_best_predicate(X, y):
+    def get_best_predicate(self, X, y):
         best_predicate = None
         best_gain = 0.0
         column_count = len(X[0])
@@ -47,12 +47,12 @@ class DecisionTree:
             # Iterate over the unique values in the column, using
             # the Predicate class to calculate the information gain for each value
             for value in column_values:
-                predicate = # TODO
-                gain = # TODO
+                predicate = Predicate(column=column, value=value)
+                gain = predicate.information_gain(X, y)
                 if gain > best_gain:
                     # Assign new values
-                    best_predicate = # TODO
-                    best_gain = # TODO
+                    best_predicate = predicate
+                    best_gain = gain
 
         return best_predicate
 
@@ -61,30 +61,31 @@ class DecisionTree:
         return self.classify_subtree(x, self.root)
 
     def classify_subtree(self, x, sub_tree):
-        pass
         # Return sub_tree if it is a leaf node (a class label) rather than a Node instance
-        # if # TODO
+        if not isinstance(sub_tree, Node):
             # Return sub_tree
-        # else:
+            return sub_tree
+
+        else:
             # Take the value of object x in the sub_tree column
-            # v = # TODO
+            v = x[sub_tree.column]
             # Check if it is a numeric value
-            # if isinstance(v, int) or isinstance(v, float):
+            if isinstance(v, int) or isinstance(v, float):
                 # If value v fits the numeric condition at the given node, proceed
                 # to the true_branch, if not - to the false_branch
-                # if v >= # TODO
-                    # branch = # TODO
-                # else:
-                    # branch = # TODO
+                if v >= sub_tree.value:
+                    branch = sub_tree.true_branch
+                else:
+                    branch = sub_tree.false_branch
             # If v is a non-numeric value, compare it for equality with the node's condition,
             # and proceed with the same recursive logic as described in the numeric case
-            # else:
-                # if v == # TODO
-                    # branch = # TODO
-                # else:
-                    # branch = # TODO
+            else:
+                if v == sub_tree.value:
+                    branch = sub_tree.true_branch
+                else:
+                    branch = sub_tree.false_branch
             # Repeat this process recursively for the new branch
-            # return # TODO
+            return self.classify_subtree(x, branch)
 
     # Below, we define a __repr__ method to provide a human-readable
     # representation of Decision Tree instances

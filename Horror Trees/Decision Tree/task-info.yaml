@@ -4,7 +4,7 @@ files:
     visible: true
     placeholders:
       - offset: 994
-        length: 29
+        length: 33
         placeholder_text: "# TODO"
         initial_state:
           length: 6
@@ -12,18 +12,20 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: pX+8+rsM8wRcGsTiDW4SQPfQkmNgfUgG9UzUeWwoRkiw/WbAplyRIMzGqfnk01Ab
         selected: true
-        status: Unchecked
-      - offset: 1187
-        length: 15
+        status: Solved
+        student_answer: "self.get_best_predicate(X=X, y=y)"
+      - offset: 1191
+        length: 22
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 1164
         initialized_from_dependency: false
         encrypted_possible_answer: ynb/d3tYMJk9u2yKlcRcTogrA9YCnase7+e+mgWSfpg=
-        selected: false
-        status: Unchecked
-      - offset: 1271
+        selected: true
+        status: Solved
+        student_answer: "predicate.divide(X, y)"
+      - offset: 1282
         length: 26
         placeholder_text: "# TODO"
         initial_state:
@@ -32,8 +34,9 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: 0rya9QBAk9ECqgB5w/PCgBvA700F4GTaNDXe90qLWT0=
         selected: true
-        status: Unchecked
-      - offset: 1325
+        status: Solved
+        student_answer: "self.build_subtree(X1, y1)"
+      - offset: 1336
         length: 26
         placeholder_text: "# TODO"
         initial_state:
@@ -42,8 +45,9 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: 0rya9QBAk9ECqgB5w/PCgL9U4nLkBNF9wxCdN7CQl/0=
         selected: true
-        status: Unchecked
-      - offset: 1722
+        status: Solved
+        student_answer: "self.build_subtree(X2, y2)"
+      - offset: 1733
         length: 35
         placeholder_text: "# TODO"
         initial_state:
@@ -52,9 +56,10 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: 5E4mXcVFlZnlsJDuP4gegqHHdJ6AQX/rEIQO/dVUucr/EqWyawRsm9iGJqsJj/3j
         selected: true
-        status: Unchecked
-      - offset: 2337
-        length: 6
+        status: Solved
+        student_answer: "unique_y[0][np.argmax(unique_y[1])]"
+      - offset: 2354
+        length: 37
         placeholder_text: "# TODO"
         initial_state:
           length: 6
@@ -62,37 +67,41 @@ files:
         initialized_from_dependency: false
         encrypted_possible_answer: A643njcVznnkIVD5ugk+M/u4h0b64vuEuoeD1u8IPE4=
         selected: true
-        status: Unchecked
-      - offset: 2367
-        length: 6
+        status: Solved
+        student_answer: "Predicate(column=column, value=value)"
+      - offset: 2415
+        length: 32
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 2266
         initialized_from_dependency: false
         encrypted_possible_answer: 8DOmu43UNlzsHatr/6leTuTwPGtUlJgYnmpsxQ8BZIwHB4Mocp2D1CzWD5VS0JYW
-        selected: false
-        status: Unchecked
-      - offset: 2488
-        length: 6
+        selected: true
+        status: Solved
+        student_answer: "predicate.information_gain(X, y)"
+      - offset: 2562
+        length: 9
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 2387
         initialized_from_dependency: false
         encrypted_possible_answer: o/VJS1vhXsp0a2BPIE5DJQ==
-        selected: false
-        status: Unchecked
-      - offset: 2527
-        length: 6
+        selected: true
+        status: Solved
+        student_answer: predicate
+      - offset: 2604
+        length: 4
         placeholder_text: "# TODO"
         initial_state:
           length: 6
           offset: 2426
         initialized_from_dependency: false
         encrypted_possible_answer: 0v9umqwZ/5aUOrSCLLcrbw==
-        selected: false
-        status: Unchecked
+        selected: true
+        status: Solved
+        student_answer: gain
     learner_created: false
   - name: divide.py
     visible: true
@@ -130,5 +139,8 @@ files:
   - name: task.py
     visible: true
     learner_created: false
-status: Unchecked
-record: -1
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 27 Jul 2026 15:39:33 UTC"
+record: 13
